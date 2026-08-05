@@ -1,8 +1,6 @@
-I am concerned with GitHub's Copilot project.
-
-![](https://github.com/hasii2011/code-ally-basic/blob/master/developer/SillyGitHub.png)
-
 ![](https://github.com/hasii2011/code-ally-basic/wiki/images/SillyGitHub.png).
+
+I am concerned with GitHub's Copilot project.
 
 I urge you to read about the [Give up GitHub](https://GiveUpGitHub.org) campaign from [the Software Freedom Conservancy](https://sfconservancy.org).
 
