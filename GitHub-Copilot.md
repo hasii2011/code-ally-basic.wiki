@@ -1,4 +1,4 @@
-![](https://github.com/hasii2011/code-ally-basic/wiki/images/SillyGitHub.png).
+[![GitHub Copilot: No Consent](https://img.shields.io/badge/GitHub%20Copilot-No%20Consent-critical?style=flat&logo=github)](https://GiveUpGitHub.org)
 
 I am concerned with GitHub's Copilot project.
 
